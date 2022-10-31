@@ -2,7 +2,7 @@ Welcome to the LAIS wiki.
 
 This space is the primary documentation source for everyone working with and contributing to the LAIS project. 
 
-## Team Members
+### Team Members
 
 The table below lists all the team members working on the LAIS application support and development. In case you have any doubts about how LAIS works, or if you have any suggestions on how to improve it, feel free to contact any of the team members:
 
