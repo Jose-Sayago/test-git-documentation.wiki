@@ -12,8 +12,8 @@ LAIS' front end is implemented using two Java frameworks:
 
 LAIS' server is hosted on a *Red Hat Enterprise Linux (RHEL) 7* operating system. The server uses:
 
-- JBoss Application Server.
-- Oracle JDK (v1.8).
+- `JBoss` Application Server.
+- `Oracle JDK (v1.8)`.
 
 ## Database
 
